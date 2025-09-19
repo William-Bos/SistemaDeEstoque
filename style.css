@@ -1,0 +1,104 @@
+/* login_usuario.css */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9fb;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+.container {
+    background: #fff;
+    color: #5a2d82;
+    padding: 40px 50px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(90, 45, 130, 0.12);
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 24px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #5a2d82;
+}
+
+.alert-error {
+    color: #c92a2a;
+    background-color: #fddede;
+    border: 1.5px solid #c92a2a;
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1rem;
+}
+
+form {
+    width: 100%;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #5a2d82;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 22px;
+    border: 1.8px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #333;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #5a2d82;
+    box-shadow: 0 0 0 3px rgba(90, 45, 130, 0.12);
+    outline: none;
+}
+
+input[type="submit"] {
+    width: 100%;
+    background-color: #5a2d82;
+    color: white;
+    padding: 14px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #7d4bba;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+}
